@@ -1,0 +1,53 @@
+# -------------------------
+# Python and environment files
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.egg-info/
+.env
+.venv/
+venv/
+ENV/
+*.log
+
+# -------------------------
+# OS & Editor junk files
+# -------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# -------------------------
+# Database files (sensitive)
+# -------------------------
+*.db
+*.sqlite
+*.sqlite3
+
+# -------------------------
+# Model checkpoints / cache
+# -------------------------
+*.h5
+*.ckpt
+*.npz
+*.npy
+*.csv
+*.json
+
+# -------------------------
+# Output files
+# -------------------------
+/outputs/
+/plots/
+/figures/
+*.png
+*.jpg
+
+# -------------------------
+# Jupyter notebook checkpoints
+# -------------------------
+.ipynb_checkpoints/
